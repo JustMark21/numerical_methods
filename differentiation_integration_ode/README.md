@@ -20,7 +20,7 @@ I increased n by 2 each time and stopped when the relative error got below 0.000
 
 **Simpson rule:** the best, only 6 pieces. It needs an even n, that's why I checked only even n for all three rules.
 
-All three rules use about one function evaluation per piece, so the left rule does more than 3000 times more work than Simpson for the same accuracy.
+All three rules use about one function evaluation per piece, so the left rule does about 3000 times more work than Simpson for the same accuracy.
 
 ## Differentiation: the slopes
 
