@@ -270,8 +270,8 @@ def main(h = 0.1, w_0 = 0):
     print("euler error at 10: ", abs(look_forward_pts[10] - look_real))
     print("taylor error at 10: ", abs(look_taylor_pts[10] - look_real))
 
-    #d) euler error = 1987678688543.1914, taylor error = 207208215442.90234 taylor is approximately 10 times more accurate
-
+    #d) euler error = 1987659281935.375, taylor error = 207188808835.08594 taylor is approximately 10 times more accurate
+    
     # Figure 2: real function, forward euler and second taylor visualized.
     plt.title("h = 0.1")
     plt.xlabel("t")
